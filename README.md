@@ -6,6 +6,8 @@ A small, privacy-focused DeepSeek Harness plugin that gives an agent durable con
 
 The plugin runs on the Host during the first step of each turn. It reads a fixed allowlist of non-secret environment variables, normalizes them, and injects a snapshot only when the rendered metadata changed.
 
+This is an ambient context plugin, not a CI control or diagnosis tool. It does not poll provider APIs, read logs or test results, trigger or rerun pipelines, or write to repositories.
+
 ## Install
 
 Install the repository into a profile:
