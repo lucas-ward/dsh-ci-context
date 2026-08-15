@@ -16,18 +16,11 @@ Install the repository into a profile:
 dsh plugin --profile web add "https://github.com/lucas-ward/dsh-ci-context.git"
 ```
 
-Then add the plugin to that profile's `cordis.patch.yml`:
-
-```yaml
-- insert:
-    - id: ci-context
-      name: dsh-ci-context
-      config: {}
-```
-
-Restart the profile after changing its composition.
+The bundled patch registers the plugin automatically. Restart the profile after installation.
 
 ## Config
+
+To override the privacy defaults, update the installed `ci-context` entry in the profile's `cordis.patch.yml`:
 
 ```yaml
 - insert:

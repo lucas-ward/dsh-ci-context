@@ -16,18 +16,11 @@
 dsh plugin --profile web add "https://github.com/lucas-ward/dsh-ci-context.git"
 ```
 
-然后在该 profile 的 `cordis.patch.yml` 中注册插件：
-
-```yaml
-- insert:
-    - id: ci-context
-      name: dsh-ci-context
-      config: {}
-```
-
-修改组合后重启 profile。
+安装命令会通过仓库自带的 Bundle Patch 自动注册插件。安装完成后重启 profile。
 
 ## 配置
+
+如需修改默认隐私设置，请编辑该 profile 的 `cordis.patch.yml` 中已安装的 `ci-context` 条目：
 
 ```yaml
 - insert:
